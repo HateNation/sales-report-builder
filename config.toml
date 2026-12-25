@@ -1,0 +1,21 @@
+# Settings for the report. No coding needed: edit, save, run again.
+
+[report]
+title = "Fern & Clay: sales report"
+currency = "$"
+top_products = 8
+
+[input]
+# Used when a CSV file is not UTF-8 (cp1252 = Western Europe, cp1251 = Cyrillic)
+fallback_encoding = "cp1252"
+# Tried from top to bottom. For US dates replace "%d/%m/%Y" with "%m/%d/%Y".
+date_formats = ["%Y-%m-%d", "%d.%m.%Y", "%d/%m/%Y", "%d %b %Y"]
+
+# Header names that may appear in your files. Case and "_" do not matter.
+[columns]
+order_id = ["order id", "order", "order no", "invoice"]
+date = ["date", "order date", "sold on"]
+product = ["product", "item", "product name"]
+category = ["category", "group", "type"]
+quantity = ["quantity", "qty", "units"]
+unit_price = ["unit price", "price", "price each"]

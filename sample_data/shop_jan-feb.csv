@@ -1,0 +1,75 @@
+Order ID,Date,Product,Category,Quantity,Unit Price
+1001,2026-01-05,Ceramic Mug,Kitchen,2,$13.80
+1002,2026-01-05,Bud Vase Set,Vases,4,$22.00
+1003,2026-01-06,  COTTON THROW ,Textiles,1,$58.00
+1004,2026-01-06,Ceramic Mug,Kitchen,1,$13.80
+1005,2026-01-06,Beeswax Pillar,Candles,4,$11.20
+1006,2026-01-06,Cotton Throw,textiles,2,$58.00
+1006,2026-01-06,Beeswax Pillar,Candles,2,$11.20
+1006,2026-01-06,Oak Serving Board,Kitchen,1,$42.00
+1007,2026-01-06,Hanging Planter,Planters,1,$27.40
+1005,2026-01-06,Beeswax Pillar,Candles,4,$11.20
+1008,2026-01-07,Oak Serving Board,Kitchen,2,$42.00
+1008,2026-01-07,Beeswax Pillar,Candles,3,$11.20
+1009,2026-01-07,Ceramic Mug,Kitchen,1,$13.80
+1009,2026-01-07,Bud Vase Set,Vases,4,$22.00
+,,,,,
+1010,2026-01-08,Terracotta Pot 12 cm,Planters,3,$9.90
+1010,2026-01-08,Cotton Throw,Textiles,3,$58.00
+1010,2026-01-08,Ceramic Mug,Kitchen,1,$13.80
+1011,2026-01-08,Oak Serving Board,Kitchen,4,$42.00
+1012,2026-01-09,Cotton Throw,Textiles,4,$58.00
+1012,2026-01-09,Ceramic Mug,Kitchen,,$13.80
+1013,2026-01-10,Bud Vase Set,Vases,3,$22.00
+1013,2026-01-10,Ceramic Mug,Kitchen,1,$13.80
+1013,2026-01-10,Linen Cushion,Textiles,1,$31.00
+1014,2026-01-11,Ceramic Mug,Kitchen,2,$13.80
+1014,2026-01-11,Beeswax Pillar,Candles,3,$11.20
+1015,2026-01-12,Stoneware Vase,Vases,2,$34.50
+1015,2026-01-12,Beeswax Pillar,Candles,1,$11.20
+1016,2026-01-12,Beeswax Pillar,Candles,1,$11.20
+1017,2026-01-16,Linen Cushion,Textiles,1,$31.00
+1018,2026-01-17,Soy Candle,Candles,3,$14.50
+1019,2026-01-17,Bud Vase Set,Vases,3,$22.00
+1019,2026-01-17,Terracotta Pot 12 cm,Planters,4,$9.90
+1019,2026-01-17,Beeswax Pillar,Candles,2,$11.20
+1020,2026-01-18,Soy Candle,Candles,4,$14.50
+1021,2026-01-21,Soy Candle,Candles,3,$14.50
+1021,2026-01-21,Cotton Throw,Textiles,1,$58.00
+1022,2026-01-23,Bud Vase Set,Vases,1,$22.00
+1023,2026-01-26,Hanging Planter,Planters,1,$27.40
+1024,2026-01-28,Beeswax Pillar,Candles,4,$11.20
+1025,2026-01-28,Linen Cushion,Textiles,2,$31.00
+1026,2026-01-29,Terracotta Pot 12 cm,Planters,3,$9.90
+1027,2026-01-29,Ceramic Mug,Kitchen,1,$13.80
+1027,2026-01-29,Cotton Throw,Textiles,4,$58.00
+1028,2026-01-30,Beeswax Pillar,Candles,4,$11.20
+1029,2026-01-30,Soy Candle,Candles,1,$14.50
+1029,2026-01-30,Ceramic Mug,Kitchen,3,$13.80
+1029,2026-01-30,Oak Serving Board,Kitchen,3,$42.00
+1030,2026-02-04,Hanging Planter,Planters,1,$27.40
+1031,2026-02-06,Beeswax Pillar,Candles,1,$11.20
+1032,2026-02-06,Cotton Throw,Textiles,4,$58.00
+1033,2026-02-07,Bud Vase Set,Vases,1,$22.00
+1034,2026-02-07,Oak Serving Board,Kitchen,1,$42.00
+1035,2026-02-08,Ceramic Mug,Kitchen,1,$13.80
+1035,2026-02-08,Stoneware Vase,Vases,1,$34.50
+1036,2026-02-08,Terracotta Pot 12 cm,Planters,4,$9.90
+1036,2026-02-08,Linen Cushion,Textiles,2,$31.00
+1036,2026-02-08,Cotton Throw,Textiles,3,$58.00
+1037,2026-02-09,Bud Vase Set,Vases,3,$22.00
+1038,2026-02-09,Beeswax Pillar,Candles,1,$11.20
+1038,2026-02-09,Ceramic Mug,Kitchen,1,$13.80
+1038,2026-02-09,Linen Cushion,Textiles,1,$31.00
+1039,2026-02-09,Linen Cushion,Textiles,1,$31.00
+1039,2026-02-09,Beeswax Pillar,Candles,4,$11.20
+1040,2026-02-12,Hanging Planter,Planters,4,$27.40
+1041,2026-02-12,Terracotta Pot 12 cm,Planters,1,$9.90
+1041,2026-02-12,Oak Serving Board,Kitchen,4,$42.00
+1042,2026-02-13,Bud Vase Set,Vases,4,$22.00
+1042,2026-02-13,Linen Cushion,Textiles,2,$31.00
+1043,2026-02-24,Cotton Throw,Textiles,1,$58.00
+1044,2026-02-24,Hanging Planter,Planters,1,$27.40
+1044,2026-02-24,Ceramic Mug,Kitchen,3,$13.80
+1045,2026-02-26,Hanging Planter,Planters,4,$27.40
+,,TOTAL,,,"$3,900.00"
